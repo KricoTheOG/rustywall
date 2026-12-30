@@ -141,5 +141,6 @@ RustyWall's source code is released under the **MIT License**.
 ---
 
 *Built with 🦀 Rust for a lighter Windows desktop.*
+*donate at nakshta.the.og@fam*
 
 </div>
